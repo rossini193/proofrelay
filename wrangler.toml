@@ -1,0 +1,15 @@
+name = "proofrelay-zyrelyx"
+main = "worker.mjs"
+compatibility_date = "2026-12-05"
+workers_dev = true
+
+[ai]
+binding = "AI"
+
+[vars]
+MODEL = "@cf/meta/llama-4-scout-17b-16e-instruct"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "proofrelay-budget-zyrelyx"
+database_id = "REPLACE_WITH_ACTUAL_DATABASE_ID"

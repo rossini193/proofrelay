@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS daily_budget (day TEXT PRIMARY KEY, runs INTEGER NOT NULL CHECK (runs >= 0 AND runs <= 40));
